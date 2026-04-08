@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpaPE: Spatial Positional Encodings for Spatially Aware Video Generation</title>
+  <meta name="description" content="Anonymous project page for SpaPE result videos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <p class="page-kicker">Anonymous Submission Website</p>
+      <h1>SpaPE: Spatial Positional Encodings for Spatially Aware Video Generation</h1>
+      <p class="page-summary">
+        This page shows all result videos for anonymous review. The results are grouped into
+        <strong>Normal</strong> and <strong>Reverse</strong> categories, with 10 videos in each group.
+      </p>
+    </header>
+
+    <section class="overview-bar" aria-label="Summary">
+      <div class="overview-item">
+        <span class="overview-label">Method</span>
+        <strong>SpaPE</strong>
+      </div>
+      <div class="overview-item">
+        <span class="overview-label">Categories</span>
+        <strong>2 groups</strong>
+      </div>
+      <div class="overview-item">
+        <span class="overview-label">Total Videos</span>
+        <strong>20 demos</strong>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-layout" aria-live="polite"></section>
+  </main>
+
+  <template id="categorySectionTemplate">
+    <section class="category-section">
+      <div class="category-header">
+        <div>
+          <p class="category-kicker"></p>
+          <h2 class="category-title"></h2>
+        </div>
+        <p class="category-count"></p>
+      </div>
+      <div class="video-grid"></div>
+    </section>
+  </template>
+
+  <template id="videoCardTemplate">
+    <article class="video-card">
+      <div class="video-frame">
+        <video controls preload="metadata" playsinline></video>
+      </div>
+      <div class="video-meta">
+        <h3 class="video-title"></h3>
+        <p class="video-notes"></p>
+      </div>
+    </article>
+  </template>
+
+  <script src="videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
